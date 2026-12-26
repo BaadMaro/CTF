@@ -8,8 +8,8 @@
 - Entrypoint: http://kuwtts5woapj65kx2ioroqfbc4lkqf4ynpe4w6xoyz7tcndva2quwcad.onion/
 
 Files:
-- Web static pages (challenge page is offline): []()
-- PDF file: [ghost-protocol-brief.pdf]()
+- Web static pages (challenge page is offline): [static-files.zip](https://github.com/BaadMaro/CTF/blob/main/PwnArena%20Operation%20Wrecking%20Ball/Peek-a-Boo%2C%20I%20See%20Your%20Origin/static-files.zip)
+- PDF file: [ghost-protocol-brief.pdf](https://github.com/BaadMaro/CTF/blob/main/PwnArena%20Operation%20Wrecking%20Ball/Peek-a-Boo%2C%20I%20See%20Your%20Origin/ghost-protocol-brief.pdf)
 
 ## Detailed solution
 
@@ -25,7 +25,7 @@ http://kuwtts5woapj65kx2ioroqfbc4lkqf4ynpe4w6xoyz7tcndva2quwcad.onion/brief/ghos
 
 <img width="1269" height="699" alt="image" src="https://github.com/user-attachments/assets/5960b235-7388-497f-bb82-2f2c73072684" /> 
 
-[ghost-protocol-brief.pdf]()
+[ghost-protocol-brief.pdf](https://github.com/BaadMaro/CTF/blob/main/PwnArena%20Operation%20Wrecking%20Ball/Peek-a-Boo%2C%20I%20See%20Your%20Origin/ghost-protocol-brief.pdf)
 
 <img width="524" height="592" alt="image" src="https://github.com/user-attachments/assets/f2d26ab6-4bc3-4c16-9d70-e3fb9ddd87ad" />
 
