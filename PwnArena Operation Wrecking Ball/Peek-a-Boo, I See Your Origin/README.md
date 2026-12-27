@@ -1,4 +1,4 @@
-# Challenge Name: Peek-a-Boo, I See Your Origin
+# Challenge 1: Peek-a-Boo, I See Your Origin
 
 ![Date](https://img.shields.io/badge/Date-26.12.2026-brightgreen.svg)  
 ![Value](https://img.shields.io/badge/Value-100-blue.svg)  
