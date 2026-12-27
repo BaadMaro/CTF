@@ -17,3 +17,4 @@ Order | Challenge |  Value
 7 | [Do Roses Leak Their Email?](https://github.com/BaadMaro/CTF/tree/main/PwnArena%20Operation%20Wrecking%20Ball/Do%20Roses%20Leak%20Their%20Email%3F) | 150
 8 | [E.T. Phone C2](https://github.com/BaadMaro/CTF/blob/main/PwnArena%20Operation%20Wrecking%20Ball/E.T.%20Phone%20C2) | 300
 9 | [A Mysql Story,Dig the Base](https://github.com/BaadMaro/CTF/tree/main/PwnArena%20Operation%20Wrecking%20Ball/A%20Mysql%20Story,Dig%20the%20Base) | 350
+10 | [9 Beacons, 9 killswitchs , Save us](https://github.com/BaadMaro/CTF/tree/main/PwnArena%20Operation%20Wrecking%20Ball/9%20Beacons,%209%20killswitchs%20,%20Save%20us) | 50
