@@ -8,7 +8,7 @@
 
 NOTE: Flag format is pwn{username}
 
-Our lead from the previous challenge: ZIP file with password `babyghost1` [hivebeacon.zip]()
+Our lead from the previous challenge: ZIP file with password `babyghost1` [hivebeacon.zip](https://github.com/BaadMaro/CTF/blob/main/PwnArena%20Operation%20Wrecking%20Ball/Nice%20to%20Meet%20You%20operator/hivebeacon.zip)
 
 ## Detailed solution 
 
