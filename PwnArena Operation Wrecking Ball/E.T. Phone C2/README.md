@@ -10,7 +10,7 @@ NOTE: Flag format is pwn{ip:port}
 Our lead from the previous challenge: [Do Roses Leak Their Email?](https://github.com/BaadMaro/CTF/tree/main/PwnArena%20Operation%20Wrecking%20Ball/Do%20Roses%20Leak%20Their%20Email%3F)
 
 - GitHub repository https://github.com/Whiterose881/vault
-- Malware executable from challenge [Nice to Meet You operator](https://github.com/BaadMaro/CTF/blob/main/PwnArena%20Operation%20Wrecking%20Ball/Nice%20to%20Meet%20You%20operator): [hivebeacon.zip]() password `babyghost1`
+- Malware executable from challenge [Nice to Meet You operator](https://github.com/BaadMaro/CTF/blob/main/PwnArena%20Operation%20Wrecking%20Ball/Nice%20to%20Meet%20You%20operator): [hivebeacon.zip](https://github.com/BaadMaro/CTF/blob/main/PwnArena%20Operation%20Wrecking%20Ball/E.T.%20Phone%20C2/hivebeacon.zip) password `babyghost1`
 
 ## Detailed solution 
 
@@ -34,7 +34,7 @@ I started by loading the exe to Ghidra but it wasn't able to decompile which cou
 
 I pointed it to `Claude` to check for that and it guided me to a patch to fix the section names back to UPX
 
-[fix_sections.py]()
+[fix_sections.py](https://github.com/BaadMaro/CTF/blob/main/PwnArena%20Operation%20Wrecking%20Ball/E.T.%20Phone%20C2/fix_sections.py)
 ```py
 import sys,hashlib
 d=bytearray(open(sys.argv[1],'rb').read())
@@ -353,7 +353,7 @@ It's `MALDEV-MACHINE`.
 
 I asked Claude to port the decryption mechanism to a Python script to simplify the process
 
-[decrypt.py]()
+[decrypt.py](https://github.com/BaadMaro/CTF/blob/main/PwnArena%20Operation%20Wrecking%20Ball/E.T.%20Phone%20C2/decrypt.py)
 ```py
 import sys, hashlib
 from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
