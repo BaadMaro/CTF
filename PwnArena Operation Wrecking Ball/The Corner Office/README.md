@@ -211,5 +211,3 @@ pwn{6aaccf1becebdae6ed467748b7e654e8}
 
 New endpoint available after gaining admin access http://162.243.72.135:50505/builds 
 
-<img width="2559" height="1527" alt="image" src="https://github.com/user-attachments/assets/8c107c71-66c9-4d8f-929f-c165f9fb7c56" />
-
