@@ -1,4 +1,4 @@
-# Challenge Name: Forge Me an Invite
+# Challenge 2: Forge Me an Invite
 
 ![Date](https://img.shields.io/badge/Date-26.12.2026-brightgreen.svg)  
 ![Value](https://img.shields.io/badge/Value-150-blue.svg)  
