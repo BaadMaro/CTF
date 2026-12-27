@@ -166,7 +166,7 @@ git-dumper http://162.243.72.135:50505/ git
 [-] Running git checkout .
 ```
 
-Here are the files [git.zip]()
+Here are the files [git.zip](https://github.com/BaadMaro/CTF/blob/main/PwnArena%20Operation%20Wrecking%20Ball/Forge%20Me%20an%20Invite/git.zip)
 
 ```
 ├── .gitignore
@@ -280,7 +280,7 @@ pwn{143dbfe536d2913a05c803c9e385aef0}
 
 ## Lead for next challenge
 
-- The App http://162.243.72.135:50505/ and source code [git.zip]()
+- The App http://162.243.72.135:50505/ and source code [git.zip](https://github.com/BaadMaro/CTF/blob/main/PwnArena%20Operation%20Wrecking%20Ball/Forge%20Me%20an%20Invite/git.zip)
 - Trying to escalate our role to other tiers 
 
 ```
