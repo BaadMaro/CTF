@@ -18,3 +18,4 @@ Order | Challenge |  Value
 8 | [E.T. Phone C2](https://github.com/BaadMaro/CTF/blob/main/PwnArena%20Operation%20Wrecking%20Ball/E.T.%20Phone%20C2) | 300
 9 | [A Mysql Story,Dig the Base](https://github.com/BaadMaro/CTF/tree/main/PwnArena%20Operation%20Wrecking%20Ball/A%20Mysql%20Story,Dig%20the%20Base) | 350
 10 | [9 Beacons, 9 killswitchs , Save us](https://github.com/BaadMaro/CTF/tree/main/PwnArena%20Operation%20Wrecking%20Ball/9%20Beacons,%209%20killswitchs%20,%20Save%20us) | 50
+11 | [Locate Whiterose](https://github.com/BaadMaro/CTF/tree/main/PwnArena%20Operation%20Wrecking%20Ball/Locate%20Whiterose) | 150
