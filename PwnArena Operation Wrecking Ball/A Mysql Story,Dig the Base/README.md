@@ -129,5 +129,5 @@ pwn{e3a9002375ea50f365240af51c6048eb}
 
 ## Lead for next challenge
 
-- Database access via adminer for the app http://162.243.90.43:44344/
-- Local file read via our database via adminer
+- Database access via Adminer for the app http://162.243.90.43:44344/
+- Local file read via our database via Adminer
