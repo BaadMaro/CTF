@@ -14,3 +14,4 @@ Order | Challenge |  Value
 4 | [Special Delivery](https://github.com/BaadMaro/CTF/tree/main/PwnArena%20Operation%20Wrecking%20Ball/Special%20Delivery) | 50
 5 | [Zip It and Rip It](https://github.com/BaadMaro/CTF/tree/main/PwnArena%20Operation%20Wrecking%20Ball/Zip%20It%20and%20Rip%20It) | 100
 6 | [Nice to Meet You operator](https://github.com/BaadMaro/CTF/tree/main/PwnArena%20Operation%20Wrecking%20Ball/Nice%20to%20Meet%20You%20operator) | 150
+7 | [Do Roses Leak Their Email?](https://github.com/BaadMaro/CTF/tree/main/PwnArena%20Operation%20Wrecking%20Ball/Do%20Roses%20Leak%20Their%20Email%3F) | 150
