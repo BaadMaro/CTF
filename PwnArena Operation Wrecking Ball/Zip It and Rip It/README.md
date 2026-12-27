@@ -12,7 +12,7 @@ Our lead from the previous challenge [Special Delivery](https://github.com/BaadM
 
 <img width="897" height="742" alt="image" src="https://github.com/user-attachments/assets/5e51507e-4da8-4703-ba37-88a87de081bf" />
 
-ZIP file [hivebeacon.zip]()
+ZIP file [hivebeacon.zip](https://github.com/BaadMaro/CTF/blob/main/PwnArena%20Operation%20Wrecking%20Ball/Zip%20It%20and%20Rip%20It/hivebeacon.zip)
 
 ## Detailed solution 
 
@@ -80,4 +80,4 @@ pwn{babyghost1}
 
 ## Lead for next challenge
 
-ZIP file [hivebeacon.zip]() + the ZIP password `babyghost1`
+ZIP file [hivebeacon.zip](https://github.com/BaadMaro/CTF/blob/main/PwnArena%20Operation%20Wrecking%20Ball/Zip%20It%20and%20Rip%20It/hivebeacon.zip) + the ZIP password `babyghost1`
