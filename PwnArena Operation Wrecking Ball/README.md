@@ -20,4 +20,5 @@ Flags
 
 Challenge |  Value
 ----------|:---------
-[Peek-a-Boo, I See Your Origin](https://github.com/BaadMaro/CTF/tree/main/PwnArena%20Operation%20Wrecking%20Ball/Peek-a-Boo%2C%20I%20See%20Your%20Origin) | 200 
+[Peek-a-Boo, I See Your Origin](https://github.com/BaadMaro/CTF/tree/main/PwnArena%20Operation%20Wrecking%20Ball/Peek-a-Boo%2C%20I%20See%20Your%20Origin) | 100
+[Forge Me an Invite](https://github.com/BaadMaro/CTF/blob/main/PwnArena%20Operation%20Wrecking%20Ball/Forge%20Me%20an%20Invite/README.md) | 150
