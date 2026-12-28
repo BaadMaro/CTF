@@ -178,7 +178,7 @@ Here is a list of different files (the ones I visited in my history)
 /var/log/Xorg.0.log
 ```
 
-`/home/whiterose/.bash_history` 107.170.32.77 is a DigitalOcean IP, so It's no realted to whiterose's location
+`/home/whiterose/.bash_history` 107.170.32.77 is a DigitalOcean IP, so It's no related to whiterose's location
 
 ```
 cd ~/dev/hivebeacon
